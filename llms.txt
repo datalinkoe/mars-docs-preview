@@ -10,7 +10,6 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 
 - [MARS: reporting system for SoftOne](https://mars-wiki.datalink.com.gr/en/): Build and change your own SoftOne reports. Comparisons with last year, drill-down, Excel, PDF and AI Assistant.
 - [Screenshots](https://mars-wiki.datalink.com.gr/en/gallery/index.html): All MARS screens in order, each with a link to its article.
-- [The CEO's 10 plagues](https://mars-wiki.datalink.com.gr/en/plagues/index.html): Ten information problems every manager runs into, and what MARS does about each one: reports, permissions, comparisons with last year, AI Assistant.
 - [MARS & AI](https://mars-wiki.datalink.com.gr/en/ai/index.html): Ask in plain language: MARS gives verified numbers and everyone sees only what they are allowed to. What it does today and what is coming soon.
 - [MARS vs BIs](https://mars-wiki.datalink.com.gr/en/compare/index.html): MARS next to Power BI, Tableau and Qlik Sense for SoftOne reporting: time to the first numbers, clean reports, changes made by users themselves and measures built on your company's rules.
 - [Pricing](https://mars-wiki.datalink.com.gr/en/pricing/index.html): MARS free forever with your turnover. Each measure group, such as sales or purchases and stock, €1,000 a year, with one more user. Every feature for everyone.
@@ -71,7 +70,6 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 
 - [MARS: σύστημα αναφορών για SoftOne](https://mars-wiki.datalink.com.gr/): Φτιάξτε και αλλάξτε μόνοι σας τις αναφορές σας στο SoftOne. Συγκρίσεις με πέρυσι, drill-down, Excel, PDF και AI Assistant.
 - [Φωτογραφίες](https://mars-wiki.datalink.com.gr/gallery/index.html): Όλες οι οθόνες του MARS με τη σειρά, με σύνδεσμο στο σχετικό άρθρο.
-- [Οι 10 πληγές του CEO](https://mars-wiki.datalink.com.gr/plagues/index.html): Δέκα προβλήματα πληροφόρησης που συναντά κάθε διευθυντής, και τι κάνει το MARS για το καθένα: αναφορές, δικαιώματα, συγκρίσεις με πέρυσι, AI Assistant.
 - [MARS & AI](https://mars-wiki.datalink.com.gr/ai/index.html): Ρωτάτε σε απλά ελληνικά, το MARS δίνει ελεγμένα νούμερα και ο καθένας βλέπει μόνο όσα δικαιούται. Τι κάνει σήμερα και τι έρχεται σύντομα.
 - [MARS vs BIs](https://mars-wiki.datalink.com.gr/compare/index.html): Το MARS δίπλα στα Power BI, Tableau και Qlik Sense για αναφορές στο SoftOne: χρόνος μέχρι τα πρώτα νούμερα, καθαρές αναφορές, αλλαγές από τον ίδιο τον χρήστη και αθροιστές με τους κανόνες της εταιρείας.
 - [Τιμοκατάλογος](https://mars-wiki.datalink.com.gr/pricing/index.html): Το MARS δωρεάν για πάντα με τον τζίρο σας. Κάθε ομάδα αθροιστών, όπως πωλήσεις ή αγορές και αποθήκη, 1.000 € τον χρόνο, με έναν ακόμα χρήστη. Όλες οι λειτουργίες για όλους.
