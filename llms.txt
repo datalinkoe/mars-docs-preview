@@ -28,6 +28,7 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 ## Guide: First steps
 
 - [Getting started with MARS](https://mars-wiki.datalink.com.gr/en/kb/getting-started.html): What MARS is, how to sign in, how to find your way around the screens and how to produce your first report in 5 steps.
+- [Account security: 2-step verification](https://mars-wiki.datalink.com.gr/en/kb/account-security.html): From **Security** at the top you turn on 2-step verification: after your password, MARS emails you a 6-digit code. On devices you trust it is not asked again for 30 days.
 - [Basic concepts of MARS](https://mars-wiki.datalink.com.gr/en/kb/concepts.html): The four concepts every MARS report is built on, with simple examples from the daily life of a trading company.
 - [MARS glossary](https://mars-wiki.datalink.com.gr/en/kb/glossary.html): The terms you meet in MARS, with a simple explanation and the Greek label you see on screen, in alphabetical order.
 
@@ -99,6 +100,7 @@ The site is in English (https://mars-wiki.datalink.com.gr/en/) and Greek (https:
 ## Οδηγίες: Πρώτα βήματα
 
 - [Ξεκινώντας με το MARS](https://mars-wiki.datalink.com.gr/kb/getting-started.html): Τι είναι το MARS, πώς συνδέεστε, πώς κινείστε στις οθόνες και πώς βγάζετε την πρώτη σας αναφορά σε 5 βήματα.
+- [Ασφάλεια λογαριασμού: επαλήθευση 2 βημάτων](https://mars-wiki.datalink.com.gr/kb/account-security.html): Από το **Ασφάλεια** στο πάνω μέρος ενεργοποιείτε την επαλήθευση 2 βημάτων: μετά τον κωδικό πρόσβασης, το MARS στέλνει έναν κωδικό 6 ψηφίων στο email σας. Στις συσκευές που εμπιστεύεστε δεν ζητείται ξανά για 30 ημέρες.
 - [Βασικές έννοιες του MARS](https://mars-wiki.datalink.com.gr/kb/concepts.html): Οι τέσσερις έννοιες πάνω στις οποίες στηρίζεται κάθε αναφορά του MARS, με απλά παραδείγματα από την καθημερινότητα μιας εμπορικής εταιρείας.
 - [Γλωσσάρι του MARS](https://mars-wiki.datalink.com.gr/kb/glossary.html): Οι όροι που συναντάτε στο MARS, με απλή εξήγηση, σε αλφαβητική σειρά.
 
