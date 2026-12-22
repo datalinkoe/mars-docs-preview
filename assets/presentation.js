@@ -1,4 +1,4 @@
-/* Σελίδα «Παρουσίαση»: εμφάνιση στην κύλιση, καρτέλες ρόλων, φόρμα επίδειξης (ανοίγει έτοιμο email). */
+/* Σελίδα «Παρουσίαση»: εμφάνιση στην κύλιση, καρτέλες ρόλων, κουμπί επίδειξης (ανοίγει έτοιμο email). */
 (function () {
   "use strict";
   var EN = document.documentElement.lang === "en";
@@ -153,52 +153,11 @@
     tick();
   })();
 
-  // ---------- φόρμα επίδειξης ----------
-  var form = document.getElementById("demo-form");
-  if (!form) return;
-  var msg = form.querySelector(".f-msg");
-  var say = function (text, cls) { msg.textContent = text; msg.className = "f-msg " + (cls || ""); };
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var bad = null;
-    form.querySelectorAll("[required]").forEach(function (f) {
-      var ok = f.type === "checkbox" ? f.checked : f.value.trim() && (f.type !== "email" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
-      f.setAttribute("aria-invalid", ok ? "false" : "true");
-      if (!ok && !bad) bad = f;
+  // ---------- κουμπί επίδειξης: ανοίγει έτοιμο email ----------
+  document.querySelectorAll(".demo-mail").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (window.gtag) window.gtag("event", "generate_lead", {form: "demo", method: "mailto"});
     });
-    if (bad) {
-      say(bad.type === "checkbox" ? T("Χρειάζεται η συναίνεσή σας για να σας απαντήσουμε.", "We need your consent in order to reply to you.") :
-          bad.type === "email" ? T("Ελέγξτε το email σας.", "Please check your email address.") :
-          T("Συμπληρώστε τα πεδία με αστερίσκο.", "Please fill in the fields marked with an asterisk."), "err");
-      bad.focus();
-      return;
-    }
-    var v = function (n) { return form.elements[n].value.trim(); };
-    var to = form.getAttribute("data-email");
-    var subject = T("MARS: αίτημα επίδειξης από ", "MARS: demo request from ") + v("company");
-    var body = [
-      T("Καλησπέρα σας,", "Hello,"), "",
-      T("Θα ήθελα μια επίδειξη του MARS.", "I would like a demo of MARS."), "",
-      T("Ονοματεπώνυμο: ", "Full name: ") + v("name"),
-      T("Εταιρεία: ", "Company: ") + v("company"),
-      "Email: " + v("email"),
-      T("Τηλέφωνο: ", "Phone: ") + (v("phone") || "-"), "",
-      T("Ερωτήσεις που θέλω να δω στην επίδειξη:", "Questions I would like to see in the demo:"),
-      v("questions") || "-", "",
-      T("(Από τη σελίδα Παρουσίαση του M.A.R.S.)", "(From the M.A.R.S. Overview page, English version)")
-    ].join("\r\n");
-    var href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-    window.location.href = href;  // ανοίγει το πρόγραμμα email του επισκέπτη, που στέλνει το μήνυμα ο ίδιος
-    msg.className = "f-msg ok";
-    msg.innerHTML = "";
-    msg.appendChild(document.createTextNode(T("Άνοιξε το πρόγραμμα email σας με έτοιμο μήνυμα. Πατήστε «Αποστολή» εκεί για να φτάσει το αίτημα. Αν δεν άνοιξε, ",
-      "Your email program opened with a ready-made message. Press “Send” there for the request to reach us. If it didn't open, ")));
-    var a = document.createElement("a");
-    a.href = href;
-    a.textContent = T("πατήστε εδώ", "click here");
-    msg.appendChild(a);
-    msg.appendChild(document.createTextNode(T(" ή γράψτε μας στο ", " or write to us at ") + to + "."));
-    if (window.gtag) window.gtag("event", "generate_lead", {form: "demo", method: "mailto"});
   });
 })();
 

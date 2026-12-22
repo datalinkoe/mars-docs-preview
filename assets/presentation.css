@@ -177,6 +177,7 @@
 .f-consent input{margin-top:3px;width:17px;height:17px;flex:none;accent-color:var(--blue)}
 .f-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .p-form .p-btn{justify-content:center;width:100%}
+.p-mail{align-self:center;align-content:center}
 .p-form .p-btn[disabled]{opacity:.6;cursor:wait;transform:none}
 .f-msg{font-size:14.5px;min-height:1px}
 .f-note{font-size:13px;color:var(--text-subtlest);text-align:center;margin-top:-4px!important}
