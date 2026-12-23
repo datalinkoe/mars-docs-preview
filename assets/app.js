@@ -614,3 +614,19 @@
     });
   });
 })();
+
+/* Μενού ☰ στο κινητό: ανοίγει και κλείνει το μενού, κλείνει με κλικ έξω από αυτό ή με Esc. */
+(function () {
+  "use strict";
+  var btn = document.querySelector(".burger"), menu = document.querySelector(".sidebar");
+  if (!btn) return;
+  var set = function (on) {
+    document.body.classList.toggle("nav-open", on);
+    btn.setAttribute("aria-expanded", on ? "true" : "false");
+  };
+  btn.addEventListener("click", function (e) { e.stopPropagation(); set(!document.body.classList.contains("nav-open")); });
+  document.addEventListener("click", function (e) {
+    if (document.body.classList.contains("nav-open") && menu && !menu.contains(e.target)) set(false);
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+})();

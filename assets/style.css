@@ -72,7 +72,8 @@ body.search-open{overflow:hidden}
 @keyframes sm-fade{from{opacity:0}}
 @keyframes sm-pop{from{opacity:0;transform:translateY(-8px) scale(.98)}}
 @media (prefers-reduced-motion:reduce){.search-modal,.search-panel{animation:none}}
-.burger{display:none;border:0;background:none;font-size:20px;color:var(--text-subtle);cursor:pointer;padding:6px;border-radius:4px}
+.burger{display:none;border:1px solid var(--border);background:none;font-size:20px;line-height:1;color:var(--text);cursor:pointer;width:44px;height:44px;flex:none;border-radius:10px}
+.side-mobile{display:none}
 .burger:hover{background:var(--hover)}
 
 /* Διάταξη */
@@ -254,7 +255,9 @@ section>h2{font-size:20px;font-weight:653;margin:28px 0 8px}
 @media (max-width:900px){
   .burger{display:block}.tabs{display:none}
   .layout.has-sidebar,.layout.has-sidebar.has-toc{grid-template-columns:minmax(0,1fr)}
-  .sidebar{position:fixed;left:0;top:var(--top);width:min(320px,86vw);z-index:40;transform:translateX(-100%);transition:transform .2s;box-shadow:var(--shadow-raised)}
+  .sidebar,.side-mobile{display:block;position:fixed;right:0;left:auto;top:var(--top);width:min(320px,86vw);height:calc(100vh - var(--top));z-index:40;transform:translateX(100%);visibility:hidden;transition:transform .2s,visibility .2s;box-shadow:var(--shadow-raised);border-right:0;border-left:1px solid var(--border-soft)}
+  body.nav-open .sidebar{visibility:visible}
+  .burger{order:99;margin-left:4px}
   body.nav-open .sidebar{transform:none}
   main{padding:20px 18px 48px}
   .pillars{grid-template-columns:1fr}
